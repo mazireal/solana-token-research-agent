@@ -1,0 +1,1 @@
+{"description":"AI research agent that monitors Solana tokens via CoinGecko API and produces a ranked daily watchlist with plain-language explanations.","engines":{"node":">=18"},"name":"solana-token-research-agent","private":true,"scripts":{"run":"node agent.mjs","start":"node server.mjs"},"type":"module","version":"1.0.0"}

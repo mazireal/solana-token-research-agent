@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Token Research Agent — CoinGecko Long Tail Hackathon</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Solana Token Research Agent</h1>
+    <p class="sub">AI agent that researches Solana tokens with live CoinGecko API data — ranked watchlist, transparent scores, plain-language reasons.</p>
+  </div>
+  <button id="refresh">↻ Run agent now</button>
+</header>
+
+<section id="meta" class="card">
+  <span id="generated">Loading…</span>
+  <span id="stats"></span>
+  <span id="status"></span>
+</section>
+
+<main>
+  <table id="board">
+    <thead>
+      <tr><th>#</th><th>Token</th><th>Price</th><th>24h</th><th>24h Vol</th><th>Liquidity</th><th>Score</th><th>24h chart</th><th>Agent's reason &amp; risks</th></tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+</main>
+
+<section class="card">
+  <h2>How the score works (no black box)</h2>
+  <p>Each token is scored out of 100 from live CoinGecko onchain data: <b>liquidity 25</b> (pool reserve, log scale), <b>volume 25</b> (24h volume, log scale), <b>momentum 20</b> (24h price change, clamped −50%…+100%), <b>activity 15</b> (unique 24h traders), <b>maturity 15</b> (pool age). Hover a score bar to see the breakdown. Risk flags are generated from the same data.</p>
+</section>
+
+<section class="card">
+  <h2>Agent reasoning log</h2>
+  <pre id="log">Loading log…</pre>
+</section>
+
+<footer>
+  <p>Data: <a href="https://www.coingecko.com/en/api">CoinGecko API</a> (onchain endpoints, network: solana) · Solana links open on Solscan / GeckoTerminal · Built for the CoinGecko × Superteam “Long Tail” hackathon, AI Agents track · This is research, not financial advice.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

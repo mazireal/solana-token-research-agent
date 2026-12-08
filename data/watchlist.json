@@ -1,0 +1,730 @@
+{
+  "generated_at": "2026-12-08T08:09:41.298Z",
+  "run_seconds": 10,
+  "api_calls": 22,
+  "pools_scanned": 40,
+  "unique_tokens": 40,
+  "source": "CoinGecko Pro API v3 — onchain endpoints, network solana",
+  "watchlist": [
+    {
+      "rank": 1,
+      "score": 97.5,
+      "breakdown": {
+        "liquidity": 23,
+        "volume": 24.8,
+        "momentum": 20,
+        "activity": 14.6,
+        "maturity": 15
+      },
+      "token": {
+        "name": "Pistacio",
+        "symbol": "Pistacio",
+        "mint": "FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2",
+        "image_url": "https://coin-images.coingecko.com/coins/images/102175828/large/62kghzjonbta424619urn6iwgyvn.?1787720858",
+        "total_supply": "975528019.344423"
+      },
+      "pool": {
+        "address": "22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU",
+        "dex": "pumpswap",
+        "name": "Pistacio / SOL"
+      },
+      "price_usd": 0.00013016004443864107,
+      "price_change": {
+        "m5": 0,
+        "h1": 12.414,
+        "h6": -18.162,
+        "h24": 217.751
+      },
+      "volume_usd_h24": 913561.474633776,
+      "reserve_usd": 40689.8556,
+      "fdv_usd": 126974.770311314,
+      "market_cap_usd": 126974.770311314,
+      "traders_h24": 3972,
+      "txns_h24": {
+        "buys": 12611,
+        "sells": 9010
+      },
+      "pool_age_hours": 2508.8,
+      "pool_created_at": "2026-08-25T19:22:21Z",
+      "sparkline": [
+        0.00013016004443864107,
+        0.00013727178563502918,
+        0.00011383331336705335,
+        0.00011617259203166416,
+        0.0001363778487360988,
+        0.00015075648515604903,
+        0.00014900474826088527,
+        0.00015943029945531846,
+        0.00016534964866005117,
+        0.00017793448735588203,
+        0.00016905874744117076,
+        0.00019569829784267593,
+        0.00020355995297072682,
+        0.00024480027856080315,
+        0.00019411627331076384,
+        0.00018262544074563748,
+        0.00012889069984882865,
+        0.00014166025886258718,
+        0.00017237557131160632,
+        0.00023145479167007688,
+        0.00025270623862419305,
+        0.00026181064688719546,
+        0.00004164976784428988,
+        0.00004162527501566713
+      ],
+      "reason": "Strong 24h volume ($913.6k); reasonable liquidity ($40.7k); up 217.8% in 24h.",
+      "risks": [],
+      "links": {
+        "solscan": "https://solscan.io/token/FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU"
+      }
+    },
+    {
+      "rank": 2,
+      "score": 96.6,
+      "breakdown": {
+        "liquidity": 24.6,
+        "volume": 25,
+        "momentum": 20,
+        "activity": 15,
+        "maturity": 12
+      },
+      "token": {
+        "name": "Satoshi Inu",
+        "symbol": "SATINU",
+        "mint": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+        "image_url": "https://assets.geckoterminal.com/r60oon065rb3ysuwkq1rmjvmh7vq",
+        "total_supply": "997009735.373591"
+      },
+      "pool": {
+        "address": "EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k",
+        "dex": "pumpswap",
+        "name": "SATINU / SOL"
+      },
+      "price_usd": 0.0013987312319888759,
+      "price_change": {
+        "m5": 8.023,
+        "h1": 3.602,
+        "h6": -59.824,
+        "h24": 208.656
+      },
+      "volume_usd_h24": 2499267.07148938,
+      "reserve_usd": 85017.8639,
+      "fdv_usd": 1420140.48461336,
+      "market_cap_usd": null,
+      "traders_h24": 13602,
+      "txns_h24": {
+        "buys": 259969,
+        "sells": 174453
+      },
+      "pool_age_hours": 27.4,
+      "pool_created_at": "2026-12-07T04:47:44Z",
+      "sparkline": [
+        0.0013840775519048745,
+        0.0012610126595996893,
+        0.001604030188603616,
+        0.0015344406528333275,
+        0.0016652782763492012,
+        0.0025068345547428704,
+        0.002846150401359341,
+        0.003622934690800922,
+        0.003694027729683364,
+        0.004104858099954113,
+        0.004148680140827583,
+        0.0042626689247417535,
+        0.003917449757569924,
+        0.0024901459493269014,
+        0.0023737104069774732,
+        0.002747284862324614,
+        0.0030723142614374906,
+        0.0012779857303389967,
+        0.0012020587424909236,
+        0.0012925590172035567,
+        0.0005650183154686778,
+        0.0004920571770993272,
+        0.0004598204497790455,
+        0.0005603780284591364
+      ],
+      "reason": "Strong 24h volume ($2.50M); deep liquidity ($85.0k reserve); up 208.7% in 24h.",
+      "risks": [],
+      "links": {
+        "solscan": "https://solscan.io/token/wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k"
+      }
+    },
+    {
+      "rank": 3,
+      "score": 96.6,
+      "breakdown": {
+        "liquidity": 25,
+        "volume": 24.5,
+        "momentum": 17.9,
+        "activity": 14.3,
+        "maturity": 15
+      },
+      "token": {
+        "name": "PsyopAnime",
+        "symbol": "PsyopAnime",
+        "mint": "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump",
+        "image_url": "https://coin-images.coingecko.com/coins/images/102171857/large/2WnkMtpz_400x400.jpg?1770119888",
+        "total_supply": "999906518.760876"
+      },
+      "pool": {
+        "address": "FpyosQzp5ijfrxqqBVNm67rfam7VsbVNAm7PUf8Yvt1c",
+        "dex": "pumpswap",
+        "name": "PsyopAnime / SOL"
+      },
+      "price_usd": 0.0006263823083245295,
+      "price_change": {
+        "m5": -0.359,
+        "h1": -3.684,
+        "h6": 37.428,
+        "h24": 84.104
+      },
+      "volume_usd_h24": 750799.414508231,
+      "reserve_usd": 129491.9079,
+      "fdv_usd": 626273.641790579,
+      "market_cap_usd": 626273.717782193,
+      "traders_h24": 3337,
+      "txns_h24": {
+        "buys": 8544,
+        "sells": 6174
+      },
+      "pool_age_hours": 7975.1,
+      "pool_created_at": "2026-01-10T01:04:58Z",
+      "sparkline": [
+        0.0006263823083245295,
+        0.0006312134622397104,
+        0.0006838162418028889,
+        0.0006803047400673191,
+        0.0008021212697680482,
+        0.00043831888313731565,
+        0.0004557991001436379,
+        0.00044334823178153373,
+        0.00043922551072724637,
+        0.0004601168495570516,
+        0.0005502513190706155,
+        0.00048565656495809767,
+        0.0004344010366842812,
+        0.0004167381460452726,
+        0.000444790439604262,
+        0.0005041804540383547,
+        0.00033115155583390377,
+        0.0003199660120151157,
+        0.00031980522271867444,
+        0.00032500177257445537,
+        0.0003220437871502088,
+        0.00032109134995505725,
+        0.0003224382323609127,
+        0.000317266261088367
+      ],
+      "reason": "Strong 24h volume ($750.8k); deep liquidity ($129.5k reserve); up 84.1% in 24h.",
+      "risks": [],
+      "links": {
+        "solscan": "https://solscan.io/token/2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/FpyosQzp5ijfrxqqBVNm67rfam7VsbVNAm7PUf8Yvt1c"
+      }
+    },
+    {
+      "rank": 4,
+      "score": 90.7,
+      "breakdown": {
+        "liquidity": 22.7,
+        "volume": 25,
+        "momentum": 20,
+        "activity": 15,
+        "maturity": 8
+      },
+      "token": {
+        "name": "Justice For Poppy",
+        "symbol": "Poppy",
+        "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+        "image_url": "https://assets.geckoterminal.com/hkm10wz4mnqv77iqnqjk7n7iz0kz",
+        "total_supply": "999999999.999"
+      },
+      "pool": {
+        "address": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+        "dex": "pumpswap",
+        "name": "Poppy / SOL"
+      },
+      "price_usd": 0.0002177772225529064,
+      "price_change": {
+        "m5": 1.202,
+        "h1": -11.363,
+        "h6": -39.309,
+        "h24": 840.283
+      },
+      "volume_usd_h24": 2476709.56989484,
+      "reserve_usd": 34427.5283,
+      "fdv_usd": 217777.222599782,
+      "market_cap_usd": null,
+      "traders_h24": 8502,
+      "txns_h24": {
+        "buys": 32534,
+        "sells": 26138
+      },
+      "pool_age_hours": 16.7,
+      "pool_created_at": "2026-12-07T15:25:48Z",
+      "sparkline": [
+        0.00021777722255290636,
+        0.00022591635467939037,
+        0.00022557168066331747,
+        0.00021989476809679365,
+        0.0002786395852987088,
+        0.0003073592276383284,
+        0.0003422977441424862,
+        0.00038400596646935396,
+        0.00040912600175288863,
+        0.0002855571389503852,
+        0.0003624733860098373,
+        0.000290353640480279,
+        0.0001978705978508233,
+        0.00026062390456236764,
+        0.00025385050595204596,
+        0.00021776375532880937,
+        0.00033683315469048544,
+        0.00011048237296938035
+      ],
+      "reason": "Strong 24h volume ($2.48M); reasonable liquidity ($34.4k); up 840.3% in 24h.",
+      "risks": [
+        "Very new pool (17h old) — high rug / volatility risk"
+      ],
+      "links": {
+        "solscan": "https://solscan.io/token/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL"
+      }
+    },
+    {
+      "rank": 5,
+      "score": 90.6,
+      "breakdown": {
+        "liquidity": 22.6,
+        "volume": 25,
+        "momentum": 20,
+        "activity": 15,
+        "maturity": 8
+      },
+      "token": {
+        "name": "Santa Hat",
+        "symbol": "SANTAHAT",
+        "mint": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
+        "image_url": "https://assets.geckoterminal.com/hy8q2ngz552te3pfs1vaqyv6jk12",
+        "total_supply": "990843906.25824"
+      },
+      "pool": {
+        "address": "AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
+        "dex": "pumpswap",
+        "name": "SANTAHAT / SOL"
+      },
+      "price_usd": 0.00018024951928827474,
+      "price_change": {
+        "m5": 2.337,
+        "h1": 1.987,
+        "h6": 36.315,
+        "h24": 743.348
+      },
+      "volume_usd_h24": 3068269.14583652,
+      "reserve_usd": 32976.958,
+      "fdv_usd": 187390.192384522,
+      "market_cap_usd": null,
+      "traders_h24": 12611,
+      "txns_h24": {
+        "buys": 56586,
+        "sells": 40697
+      },
+      "pool_age_hours": 14.9,
+      "pool_created_at": "2026-12-07T17:16:30Z",
+      "sparkline": [
+        0.00017797144451732095,
+        0.00019195026814119987,
+        0.00021721016862092884,
+        0.0001606380554415145,
+        0.00016203520903020142,
+        0.00012766365502408898,
+        0.0001429016636603006,
+        0.00013205761078459463,
+        0.00012592683999755177,
+        0.00012107524454286343,
+        0.00013780272045941898,
+        0.00010275881156368818,
+        0.0001925479012993746,
+        0.00022562206086986544,
+        0.00035489889010599485,
+        0.00016410473572328596
+      ],
+      "reason": "Strong 24h volume ($3.07M); reasonable liquidity ($33.0k); up 743.3% in 24h.",
+      "risks": [
+        "Very new pool (15h old) — high rug / volatility risk"
+      ],
+      "links": {
+        "solscan": "https://solscan.io/token/4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs"
+      }
+    },
+    {
+      "rank": 6,
+      "score": 88.6,
+      "breakdown": {
+        "liquidity": 25,
+        "volume": 25,
+        "momentum": 9.7,
+        "activity": 13.9,
+        "maturity": 15
+      },
+      "token": {
+        "name": "Claudia",
+        "symbol": "CLAUDIA",
+        "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+        "image_url": "https://coin-images.coingecko.com/coins/images/102179377/large/claudia.png?1795766808",
+        "total_supply": "946211389.118534"
+      },
+      "pool": {
+        "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+        "dex": "pumpswap",
+        "name": "CLAUDIA / SOL"
+      },
+      "price_usd": 0.013082738622927345,
+      "price_change": {
+        "m5": 0.243,
+        "h1": -3.86,
+        "h6": 12.966,
+        "h24": 22.918
+      },
+      "volume_usd_h24": 1346421.13623989,
+      "reserve_usd": 524463.9856,
+      "fdv_usd": 12316000.4184067,
+      "market_cap_usd": 12316000.4184067,
+      "traders_h24": 2717,
+      "txns_h24": {
+        "buys": 6496,
+        "sells": 6487
+      },
+      "pool_age_hours": 1494.4,
+      "pool_created_at": "2026-10-07T01:44:30Z",
+      "sparkline": [
+        0.01314835004910718,
+        0.013006462559408686,
+        0.012654624406937279,
+        0.012433615475404046,
+        0.012338589569103183,
+        0.012112721827167586,
+        0.011649397000867371,
+        0.011654466949385033,
+        0.012059672015090181,
+        0.0119190356605478,
+        0.012346853664686101,
+        0.012812846057348238,
+        0.012193938909183558,
+        0.01218342529460661,
+        0.012865561634373577,
+        0.013510626785844308,
+        0.011066614968950825,
+        0.010926075733426983,
+        0.010966807448028715,
+        0.010817877908600296,
+        0.011010779247768629,
+        0.011365255558144154,
+        0.011806784222524897,
+        0.010971078558118897
+      ],
+      "reason": "Strong 24h volume ($1.35M); deep liquidity ($524.5k reserve); up 22.9% in 24h.",
+      "risks": [],
+      "links": {
+        "solscan": "https://solscan.io/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr"
+      }
+    },
+    {
+      "rank": 7,
+      "score": 85.9,
+      "breakdown": {
+        "liquidity": 25,
+        "volume": 24.3,
+        "momentum": 8.2,
+        "activity": 13.4,
+        "maturity": 15
+      },
+      "token": {
+        "name": "ni hao cat",
+        "symbol": "mihao",
+        "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+        "image_url": "https://coin-images.coingecko.com/coins/images/102180225/large/g1i6vgqt2s0oe4tclnb3j8zbg8jz.?1794394690",
+        "total_supply": "940793446.504861"
+      },
+      "pool": {
+        "address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+        "dex": "pumpswap",
+        "name": "mihao / SOL"
+      },
+      "price_usd": 0.003267554712277872,
+      "price_change": {
+        "m5": 0.542,
+        "h1": -0.776,
+        "h6": 0.75,
+        "h24": 11.347
+      },
+      "volume_usd_h24": 676514.992157197,
+      "reserve_usd": 218431.2676,
+      "fdv_usd": 3077338.7080381,
+      "market_cap_usd": 3077338.75520512,
+      "traders_h24": 2066,
+      "txns_h24": {
+        "buys": 5089,
+        "sells": 3192
+      },
+      "pool_age_hours": 1047.4,
+      "pool_created_at": "2026-10-25T16:43:15Z",
+      "sparkline": [
+        0.003267554712277872,
+        0.0032644747411650103,
+        0.00332064846964116,
+        0.0033115275152923946,
+        0.0033587828264928666,
+        0.003333890954629496,
+        0.0033554495648456927,
+        0.0032700458337626827,
+        0.0032735568398485643,
+        0.0034683731200239112,
+        0.00328664490000475,
+        0.003408005053761015,
+        0.0036238881106000387,
+        0.0026286108397430698,
+        0.002745224985255748,
+        0.0027264146812164486,
+        0.0028522713640314968,
+        0.002925736557645068,
+        0.002881904557000962,
+        0.0029805018409321754,
+        0.0030238267283975925,
+        0.0030258697438861554,
+        0.003125045203770957,
+        0.00312614651436725
+      ],
+      "reason": "Strong 24h volume ($676.5k); deep liquidity ($218.4k reserve); up 11.3% in 24h.",
+      "risks": [],
+      "links": {
+        "solscan": "https://solscan.io/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+      }
+    },
+    {
+      "rank": 8,
+      "score": 84.7,
+      "breakdown": {
+        "liquidity": 25,
+        "volume": 25,
+        "momentum": 5.8,
+        "activity": 13.9,
+        "maturity": 15
+      },
+      "token": {
+        "name": "Zcash",
+        "symbol": "ZEC",
+        "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+        "image_url": "https://coin-images.coingecko.com/coins/images/70472/large/zcash.png?1762156993",
+        "total_supply": "105237.41052278"
+      },
+      "pool": {
+        "address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+        "dex": "orca",
+        "name": "ZEC / SOL"
+      },
+      "price_usd": 761.3461531910654,
+      "price_change": {
+        "m5": -0.227,
+        "h1": -1.337,
+        "h6": 1.2,
+        "h24": -6.538
+      },
+      "volume_usd_h24": 11050318.8196815,
+      "reserve_usd": 2835240.3062,
+      "fdv_usd": 80096612.7879138,
+      "market_cap_usd": 80244482.2661709,
+      "traders_h24": 2682,
+      "txns_h24": {
+        "buys": 14575,
+        "sells": 13401
+      },
+      "pool_age_hours": 5117.6,
+      "pool_created_at": "2026-05-09T02:35:31Z",
+      "sparkline": [
+        761.5584443322248,
+        765.2145489350138,
+        774.055205443512,
+        773.866160940702,
+        767.8885194898255,
+        768.9514260416587,
+        756.294903693719,
+        747.9510359895645,
+        742.7365800420423,
+        739.2876996695737,
+        752.6934005818107,
+        745.6368802831622,
+        739.6654646423106,
+        737.8127051402045,
+        725.5159876833849,
+        750.6961162288153,
+        749.3144946961539,
+        785.3509381959809,
+        767.9488362946703,
+        780.7416608626899,
+        795.8760516137738,
+        796.7247119717642,
+        809.2486822701587,
+        834.0311394771126
+      ],
+      "reason": "Strong 24h volume ($11.05M); deep liquidity ($2.84M reserve); 2.7k traders in 24h.",
+      "risks": [],
+      "links": {
+        "solscan": "https://solscan.io/token/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C"
+      }
+    },
+    {
+      "rank": 9,
+      "score": 82.6,
+      "breakdown": {
+        "liquidity": 25,
+        "volume": 25,
+        "momentum": 6.2,
+        "activity": 11.4,
+        "maturity": 15
+      },
+      "token": {
+        "name": "Ava AI",
+        "symbol": "AVA",
+        "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+        "image_url": "https://coin-images.coingecko.com/coins/images/51935/large/7VZQ0qhB_400x400_%282%29.jpg?1732206907",
+        "total_supply": "999189718.2252"
+      },
+      "pool": {
+        "address": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+        "dex": "raydium",
+        "name": "AVA / SOL"
+      },
+      "price_usd": 0.00852381443934226,
+      "price_change": {
+        "m5": -0.253,
+        "h1": -0.433,
+        "h6": 6.796,
+        "h24": -3.68
+      },
+      "volume_usd_h24": 1177311.31941268,
+      "reserve_usd": 989774.5089,
+      "fdv_usd": 8516907.7475083,
+      "market_cap_usd": 8516907.74750831,
+      "traders_h24": 654,
+      "txns_h24": {
+        "buys": 7569,
+        "sells": 7689
+      },
+      "pool_age_hours": 18109.1,
+      "pool_created_at": "2024-11-13T19:03:45Z",
+      "sparkline": [
+        0.008567359161180023,
+        0.008285198079943249,
+        0.0084251065887173,
+        0.008259486112474098,
+        0.0081257086388292,
+        0.008197517127388282,
+        0.008323900193631164,
+        0.007886317660357637,
+        0.007533806581881786,
+        0.007653689066733931,
+        0.007626109427840063,
+        0.00754057331695562,
+        0.007600848581946697,
+        0.007603562714267418,
+        0.007775120512444269,
+        0.007794173257150766,
+        0.007626279594579132,
+        0.0078027094993714605,
+        0.007746976669978016,
+        0.007322111887486827,
+        0.007252153555212286,
+        0.007589255104461328,
+        0.007801320189801048,
+        0.00836711504006105
+      ],
+      "reason": "Strong 24h volume ($1.18M); deep liquidity ($989.8k reserve); established pool (754.5d old).",
+      "risks": [],
+      "links": {
+        "solscan": "https://solscan.io/token/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k"
+      }
+    },
+    {
+      "rank": 10,
+      "score": 82.6,
+      "breakdown": {
+        "liquidity": 25,
+        "volume": 24.8,
+        "momentum": 5.4,
+        "activity": 12.4,
+        "maturity": 15
+      },
+      "token": {
+        "name": "STRK",
+        "symbol": "STRK",
+        "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+        "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+        "total_supply": "43186745.0722511"
+      },
+      "pool": {
+        "address": "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg",
+        "dex": "meteora",
+        "name": "STRK / USDC"
+      },
+      "price_usd": 0.055923279947179015,
+      "price_change": {
+        "m5": -0.48,
+        "h1": -4.843,
+        "h6": -0.946,
+        "h24": -9.449
+      },
+      "volume_usd_h24": 884599.659069681,
+      "reserve_usd": 220707.7667,
+      "fdv_usd": 2415144.43480478,
+      "market_cap_usd": 442120881.262185,
+      "traders_h24": 1157,
+      "txns_h24": {
+        "buys": 2430,
+        "sells": 3429
+      },
+      "pool_age_hours": 7838.8,
+      "pool_created_at": "2026-01-15T17:21:27Z",
+      "sparkline": [
+        0.05592327994717901,
+        0.05616201829774974,
+        0.0596096135054244,
+        0.06178611195598914,
+        0.06109676690458723,
+        0.06106124555431439,
+        0.05981794774374908,
+        0.054797986751740656,
+        0.052383449519353316,
+        0.05343923649618528,
+        0.053221819701638855,
+        0.0513601666211581,
+        0.051872223261684565,
+        0.05269071400733354,
+        0.053970344446903754,
+        0.054792389223557676,
+        0.053435443141555156,
+        0.0586398734245843,
+        0.05013312724397535,
+        0.05290144714760759,
+        0.05323096237940143,
+        0.054529890745120525,
+        0.05648810972556047,
+        0.05703934497191904
+      ],
+      "reason": "Strong 24h volume ($884.6k); deep liquidity ($220.7k reserve); 1.2k traders in 24h.",
+      "risks": [],
+      "links": {
+        "solscan": "https://solscan.io/token/HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg"
+      }
+    }
+  ]
+}
