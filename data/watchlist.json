@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T08:09:41.298Z",
-  "run_seconds": 10,
+  "generated_at": "2026-12-08T08:10:59.893Z",
+  "run_seconds": 8,
   "api_calls": 22,
   "pools_scanned": 40,
   "unique_tokens": 40,
@@ -28,26 +28,26 @@
         "dex": "pumpswap",
         "name": "Pistacio / SOL"
       },
-      "price_usd": 0.00013016004443864107,
+      "price_usd": 0.00012841337796343338,
       "price_change": {
-        "m5": 0,
-        "h1": 12.414,
-        "h6": -18.162,
-        "h24": 217.751
+        "m5": 0.004,
+        "h1": 12.418,
+        "h6": -18.158,
+        "h24": 217.764
       },
-      "volume_usd_h24": 913561.474633776,
-      "reserve_usd": 40689.8556,
-      "fdv_usd": 126974.770311314,
-      "market_cap_usd": 126974.770311314,
+      "volume_usd_h24": 913576.151875569,
+      "reserve_usd": 40647.6125,
+      "fdv_usd": 126980.175516964,
+      "market_cap_usd": 126980.175516964,
       "traders_h24": 3972,
       "txns_h24": {
-        "buys": 12611,
+        "buys": 12612,
         "sells": 9010
       },
       "pool_age_hours": 2508.8,
       "pool_created_at": "2026-08-25T19:22:21Z",
       "sparkline": [
-        0.00013016004443864107,
+        0.00012841337796343338,
         0.00013727178563502918,
         0.00011383331336705335,
         0.00011617259203166416,
@@ -72,7 +72,7 @@
         0.00004164976784428988,
         0.00004162527501566713
       ],
-      "reason": "Strong 24h volume ($913.6k); reasonable liquidity ($40.7k); up 217.8% in 24h.",
+      "reason": "Strong 24h volume ($913.6k); reasonable liquidity ($40.6k); up 217.8% in 24h.",
       "risks": [],
       "links": {
         "solscan": "https://solscan.io/token/FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2",
@@ -101,26 +101,26 @@
         "dex": "pumpswap",
         "name": "SATINU / SOL"
       },
-      "price_usd": 0.0013987312319888759,
+      "price_usd": 0.0013720191885992661,
       "price_change": {
-        "m5": 8.023,
-        "h1": 3.602,
-        "h6": -59.824,
-        "h24": 208.656
+        "m5": 2.303,
+        "h1": -1.884,
+        "h6": -61.951,
+        "h24": 192.311
       },
-      "volume_usd_h24": 2499267.07148938,
-      "reserve_usd": 85017.8639,
-      "fdv_usd": 1420140.48461336,
+      "volume_usd_h24": 2502300.71068857,
+      "reserve_usd": 83073.3959,
+      "fdv_usd": 1344936.83788192,
       "market_cap_usd": null,
-      "traders_h24": 13602,
+      "traders_h24": 13604,
       "txns_h24": {
-        "buys": 259969,
-        "sells": 174453
+        "buys": 260172,
+        "sells": 174561
       },
       "pool_age_hours": 27.4,
       "pool_created_at": "2026-12-07T04:47:44Z",
       "sparkline": [
-        0.0013840775519048745,
+        0.0013720191885992661,
         0.0012610126595996893,
         0.001604030188603616,
         0.0015344406528333275,
@@ -145,7 +145,7 @@
         0.0004598204497790455,
         0.0005603780284591364
       ],
-      "reason": "Strong 24h volume ($2.50M); deep liquidity ($85.0k reserve); up 208.7% in 24h.",
+      "reason": "Strong 24h volume ($2.50M); deep liquidity ($83.1k reserve); up 192.3% in 24h.",
       "risks": [],
       "links": {
         "solscan": "https://solscan.io/token/wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
@@ -154,11 +154,11 @@
     },
     {
       "rank": 3,
-      "score": 96.6,
+      "score": 96.5,
       "breakdown": {
         "liquidity": 25,
         "volume": 24.5,
-        "momentum": 17.9,
+        "momentum": 17.7,
         "activity": 14.3,
         "maturity": 15
       },
@@ -174,26 +174,26 @@
         "dex": "pumpswap",
         "name": "PsyopAnime / SOL"
       },
-      "price_usd": 0.0006263823083245295,
+      "price_usd": 0.0006229391710176068,
       "price_change": {
-        "m5": -0.359,
-        "h1": -3.684,
-        "h6": 37.428,
-        "h24": 84.104
+        "m5": -0.899,
+        "h1": -4.206,
+        "h6": 36.683,
+        "h24": 83.107
       },
-      "volume_usd_h24": 750799.414508231,
-      "reserve_usd": 129491.9079,
-      "fdv_usd": 626273.641790579,
-      "market_cap_usd": 626273.717782193,
-      "traders_h24": 3337,
+      "volume_usd_h24": 750931.969785898,
+      "reserve_usd": 129933.2828,
+      "fdv_usd": 622880.937874396,
+      "market_cap_usd": 622881.013454341,
+      "traders_h24": 3338,
       "txns_h24": {
-        "buys": 8544,
-        "sells": 6174
+        "buys": 8548,
+        "sells": 6179
       },
       "pool_age_hours": 7975.1,
       "pool_created_at": "2026-01-10T01:04:58Z",
       "sparkline": [
-        0.0006263823083245295,
+        0.0006229391710176067,
         0.0006312134622397104,
         0.0006838162418028889,
         0.0006803047400673191,
@@ -218,7 +218,7 @@
         0.0003224382323609127,
         0.000317266261088367
       ],
-      "reason": "Strong 24h volume ($750.8k); deep liquidity ($129.5k reserve); up 84.1% in 24h.",
+      "reason": "Strong 24h volume ($750.9k); deep liquidity ($129.9k reserve); up 83.1% in 24h.",
       "risks": [],
       "links": {
         "solscan": "https://solscan.io/token/2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump",
@@ -247,26 +247,26 @@
         "dex": "pumpswap",
         "name": "Poppy / SOL"
       },
-      "price_usd": 0.0002177772225529064,
+      "price_usd": 0.00022298639604879944,
       "price_change": {
-        "m5": 1.202,
-        "h1": -11.363,
-        "h6": -39.309,
-        "h24": 840.283
+        "m5": 3.623,
+        "h1": -9.243,
+        "h6": -37.857,
+        "h24": 862.774
       },
-      "volume_usd_h24": 2476709.56989484,
-      "reserve_usd": 34427.5283,
-      "fdv_usd": 217777.222599782,
+      "volume_usd_h24": 2477594.6674502,
+      "reserve_usd": 34675.4079,
+      "fdv_usd": 222986.395999777,
       "market_cap_usd": null,
       "traders_h24": 8502,
       "txns_h24": {
-        "buys": 32534,
-        "sells": 26138
+        "buys": 32546,
+        "sells": 26146
       },
-      "pool_age_hours": 16.7,
+      "pool_age_hours": 16.8,
       "pool_created_at": "2026-12-07T15:25:48Z",
       "sparkline": [
-        0.00021777722255290636,
+        0.00022298639604879944,
         0.00022591635467939037,
         0.00022557168066331747,
         0.00021989476809679365,
@@ -285,7 +285,7 @@
         0.00033683315469048544,
         0.00011048237296938035
       ],
-      "reason": "Strong 24h volume ($2.48M); reasonable liquidity ($34.4k); up 840.3% in 24h.",
+      "reason": "Strong 24h volume ($2.48M); reasonable liquidity ($34.7k); up 862.8% in 24h.",
       "risks": [
         "Very new pool (17h old) — high rug / volatility risk"
       ],
@@ -316,26 +316,26 @@
         "dex": "pumpswap",
         "name": "SANTAHAT / SOL"
       },
-      "price_usd": 0.00018024951928827474,
+      "price_usd": 0.00018909597915256458,
       "price_change": {
-        "m5": 2.337,
-        "h1": 1.987,
-        "h6": 36.315,
-        "h24": 743.348
+        "m5": 0.782,
+        "h1": 0.438,
+        "h6": 34.245,
+        "h24": 730.539
       },
-      "volume_usd_h24": 3068269.14583652,
-      "reserve_usd": 32976.958,
-      "fdv_usd": 187390.192384522,
+      "volume_usd_h24": 3069260.93832084,
+      "reserve_usd": 32489.3822,
+      "fdv_usd": 184544.099383178,
       "market_cap_usd": null,
-      "traders_h24": 12611,
+      "traders_h24": 12616,
       "txns_h24": {
-        "buys": 56586,
-        "sells": 40697
+        "buys": 56599,
+        "sells": 40707
       },
       "pool_age_hours": 14.9,
       "pool_created_at": "2026-12-07T17:16:30Z",
       "sparkline": [
-        0.00017797144451732095,
+        0.00018909597915256455,
         0.00019195026814119987,
         0.00021721016862092884,
         0.0001606380554415145,
@@ -352,7 +352,7 @@
         0.00035489889010599485,
         0.00016410473572328596
       ],
-      "reason": "Strong 24h volume ($3.07M); reasonable liquidity ($33.0k); up 743.3% in 24h.",
+      "reason": "Strong 24h volume ($3.07M); reasonable liquidity ($32.5k); up 730.5% in 24h.",
       "risks": [
         "Very new pool (15h old) — high rug / volatility risk"
       ],
@@ -363,11 +363,11 @@
     },
     {
       "rank": 6,
-      "score": 88.6,
+      "score": 88.8,
       "breakdown": {
         "liquidity": 25,
         "volume": 25,
-        "momentum": 9.7,
+        "momentum": 9.9,
         "activity": 13.9,
         "maturity": 15
       },
@@ -383,26 +383,26 @@
         "dex": "pumpswap",
         "name": "CLAUDIA / SOL"
       },
-      "price_usd": 0.013082738622927345,
+      "price_usd": 0.013145437381245613,
       "price_change": {
-        "m5": 0.243,
-        "h1": -3.86,
-        "h6": 12.966,
-        "h24": 22.918
+        "m5": 1.07,
+        "h1": -3.066,
+        "h6": 13.898,
+        "h24": 23.933
       },
-      "volume_usd_h24": 1346421.13623989,
-      "reserve_usd": 524463.9856,
-      "fdv_usd": 12316000.4184067,
-      "market_cap_usd": 12316000.4184067,
-      "traders_h24": 2717,
+      "volume_usd_h24": 1347039.09266427,
+      "reserve_usd": 526161.0714,
+      "fdv_usd": 12417652.6175982,
+      "market_cap_usd": 12417652.6175982,
+      "traders_h24": 2721,
       "txns_h24": {
-        "buys": 6496,
-        "sells": 6487
+        "buys": 6502,
+        "sells": 6488
       },
       "pool_age_hours": 1494.4,
       "pool_created_at": "2026-10-07T01:44:30Z",
       "sparkline": [
-        0.01314835004910718,
+        0.013145437381245613,
         0.013006462559408686,
         0.012654624406937279,
         0.012433615475404046,
@@ -427,7 +427,7 @@
         0.011806784222524897,
         0.010971078558118897
       ],
-      "reason": "Strong 24h volume ($1.35M); deep liquidity ($524.5k reserve); up 22.9% in 24h.",
+      "reason": "Strong 24h volume ($1.35M); deep liquidity ($526.2k reserve); up 23.9% in 24h.",
       "risks": [],
       "links": {
         "solscan": "https://solscan.io/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
@@ -456,26 +456,26 @@
         "dex": "pumpswap",
         "name": "mihao / SOL"
       },
-      "price_usd": 0.003267554712277872,
+      "price_usd": 0.0032905006660461115,
       "price_change": {
-        "m5": 0.542,
-        "h1": -0.776,
-        "h6": 0.75,
-        "h24": 11.347
+        "m5": 0.436,
+        "h1": -0.88,
+        "h6": 0.643,
+        "h24": 11.23
       },
-      "volume_usd_h24": 676514.992157197,
-      "reserve_usd": 218431.2676,
-      "fdv_usd": 3077338.7080381,
-      "market_cap_usd": 3077338.75520512,
-      "traders_h24": 2066,
+      "volume_usd_h24": 676529.292045587,
+      "reserve_usd": 217873.1638,
+      "fdv_usd": 3074094.05914568,
+      "market_cap_usd": 3074094.10626296,
+      "traders_h24": 2068,
       "txns_h24": {
         "buys": 5089,
-        "sells": 3192
+        "sells": 3194
       },
-      "pool_age_hours": 1047.4,
+      "pool_age_hours": 1047.5,
       "pool_created_at": "2026-10-25T16:43:15Z",
       "sparkline": [
-        0.003267554712277872,
+        0.003290500666046111,
         0.0032644747411650103,
         0.00332064846964116,
         0.0033115275152923946,
@@ -500,7 +500,7 @@
         0.003125045203770957,
         0.00312614651436725
       ],
-      "reason": "Strong 24h volume ($676.5k); deep liquidity ($218.4k reserve); up 11.3% in 24h.",
+      "reason": "Strong 24h volume ($676.5k); deep liquidity ($217.9k reserve); up 11.2% in 24h.",
       "risks": [],
       "links": {
         "solscan": "https://solscan.io/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
@@ -529,26 +529,26 @@
         "dex": "orca",
         "name": "ZEC / SOL"
       },
-      "price_usd": 761.3461531910654,
+      "price_usd": 762.2362217979464,
       "price_change": {
-        "m5": -0.227,
-        "h1": -1.337,
-        "h6": 1.2,
-        "h24": -6.538
+        "m5": -0.08,
+        "h1": -1.191,
+        "h6": 1.349,
+        "h24": -6.4
       },
-      "volume_usd_h24": 11050318.8196815,
-      "reserve_usd": 2835240.3062,
-      "fdv_usd": 80096612.7879138,
-      "market_cap_usd": 80244482.2661709,
+      "volume_usd_h24": 11060256.8700943,
+      "reserve_usd": 2827521.5327,
+      "fdv_usd": 80215082.7694205,
+      "market_cap_usd": 80363170.9597273,
       "traders_h24": 2682,
       "txns_h24": {
         "buys": 14575,
-        "sells": 13401
+        "sells": 13426
       },
       "pool_age_hours": 5117.6,
       "pool_created_at": "2026-05-09T02:35:31Z",
       "sparkline": [
-        761.5584443322248,
+        762.111538119317,
         765.2145489350138,
         774.055205443512,
         773.866160940702,
@@ -573,7 +573,7 @@
         809.2486822701587,
         834.0311394771126
       ],
-      "reason": "Strong 24h volume ($11.05M); deep liquidity ($2.84M reserve); 2.7k traders in 24h.",
+      "reason": "Strong 24h volume ($11.06M); deep liquidity ($2.83M reserve); 2.7k traders in 24h.",
       "risks": [],
       "links": {
         "solscan": "https://solscan.io/token/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -602,26 +602,26 @@
         "dex": "raydium",
         "name": "AVA / SOL"
       },
-      "price_usd": 0.00852381443934226,
+      "price_usd": 0.008552233405654785,
       "price_change": {
-        "m5": -0.253,
-        "h1": -0.433,
-        "h6": 6.796,
-        "h24": -3.68
+        "m5": -0.414,
+        "h1": -0.593,
+        "h6": 6.624,
+        "h24": -3.834
       },
-      "volume_usd_h24": 1177311.31941268,
-      "reserve_usd": 989774.5089,
-      "fdv_usd": 8516907.7475083,
-      "market_cap_usd": 8516907.74750831,
-      "traders_h24": 654,
+      "volume_usd_h24": 1177745.08511133,
+      "reserve_usd": 989538.2486,
+      "fdv_usd": 8503239.12692395,
+      "market_cap_usd": 8503239.12692396,
+      "traders_h24": 655,
       "txns_h24": {
-        "buys": 7569,
-        "sells": 7689
+        "buys": 7571,
+        "sells": 7699
       },
       "pool_age_hours": 18109.1,
       "pool_created_at": "2024-11-13T19:03:45Z",
       "sparkline": [
-        0.008567359161180023,
+        0.008552233405654783,
         0.008285198079943249,
         0.0084251065887173,
         0.008259486112474098,
@@ -646,7 +646,7 @@
         0.007801320189801048,
         0.00836711504006105
       ],
-      "reason": "Strong 24h volume ($1.18M); deep liquidity ($989.8k reserve); established pool (754.5d old).",
+      "reason": "Strong 24h volume ($1.18M); deep liquidity ($989.5k reserve); established pool (754.5d old).",
       "risks": [],
       "links": {
         "solscan": "https://solscan.io/token/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
@@ -655,75 +655,75 @@
     },
     {
       "rank": 10,
-      "score": 82.6,
+      "score": 82.5,
       "breakdown": {
         "liquidity": 25,
-        "volume": 24.8,
-        "momentum": 5.4,
+        "volume": 23.1,
+        "momentum": 7,
         "activity": 12.4,
         "maturity": 15
       },
       "token": {
-        "name": "STRK",
-        "symbol": "STRK",
-        "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
-        "image_url": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
-        "total_supply": "43186745.0722511"
+        "name": "Catecoin",
+        "symbol": "CATE",
+        "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+        "image_url": "https://assets.geckoterminal.com/a0g5k3pvfiamtkx7olvnchrdsa4e",
+        "total_supply": "964138900.530732"
       },
       "pool": {
-        "address": "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg",
-        "dex": "meteora",
-        "name": "STRK / USDC"
+        "address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+        "dex": "pumpswap",
+        "name": "CATE / SOL"
       },
-      "price_usd": 0.055923279947179015,
+      "price_usd": 0.018675358984754916,
       "price_change": {
-        "m5": -0.48,
-        "h1": -4.843,
-        "h6": -0.946,
-        "h24": -9.449
+        "m5": 0.594,
+        "h1": -0.75,
+        "h6": 0.079,
+        "h24": 2.383
       },
-      "volume_usd_h24": 884599.659069681,
-      "reserve_usd": 220707.7667,
-      "fdv_usd": 2415144.43480478,
-      "market_cap_usd": 442120881.262185,
-      "traders_h24": 1157,
+      "volume_usd_h24": 353177.714735651,
+      "reserve_usd": 1238369.7258,
+      "fdv_usd": 18095297.9824535,
+      "market_cap_usd": 18099756.8562346,
+      "traders_h24": 1130,
       "txns_h24": {
-        "buys": 2430,
-        "sells": 3429
+        "buys": 1987,
+        "sells": 1641
       },
-      "pool_age_hours": 7838.8,
-      "pool_created_at": "2026-01-15T17:21:27Z",
+      "pool_age_hours": 3231.6,
+      "pool_created_at": "2026-07-26T16:32:43Z",
       "sparkline": [
-        0.05592327994717901,
-        0.05616201829774974,
-        0.0596096135054244,
-        0.06178611195598914,
-        0.06109676690458723,
-        0.06106124555431439,
-        0.05981794774374908,
-        0.054797986751740656,
-        0.052383449519353316,
-        0.05343923649618528,
-        0.053221819701638855,
-        0.0513601666211581,
-        0.051872223261684565,
-        0.05269071400733354,
-        0.053970344446903754,
-        0.054792389223557676,
-        0.053435443141555156,
-        0.0586398734245843,
-        0.05013312724397535,
-        0.05290144714760759,
-        0.05323096237940143,
-        0.054529890745120525,
-        0.05648810972556047,
-        0.05703934497191904
+        0.01876835170697366,
+        0.018681601798753337,
+        0.019006498496573477,
+        0.018983489009283587,
+        0.01893600951640756,
+        0.019246028005243034,
+        0.018766348602801464,
+        0.01842049722327096,
+        0.01804594376448875,
+        0.01831937241410779,
+        0.018134829847530815,
+        0.018077116968627134,
+        0.018407831542629746,
+        0.01817388117950535,
+        0.018006205558192077,
+        0.018231722547006963,
+        0.018256707103941644,
+        0.018558315338492882,
+        0.018545205727565635,
+        0.01784912737508324,
+        0.017738045996930567,
+        0.018174665450425967,
+        0.018344063343737255,
+        0.01873601004869748
       ],
-      "reason": "Strong 24h volume ($884.6k); deep liquidity ($220.7k reserve); 1.2k traders in 24h.",
+      "reason": "Strong 24h volume ($353.2k); deep liquidity ($1.24M reserve); 1.1k traders in 24h.",
       "risks": [],
       "links": {
-        "solscan": "https://solscan.io/token/HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
-        "geckoterminal": "https://www.geckoterminal.com/solana/pools/Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg"
+        "solscan": "https://solscan.io/token/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+        "geckoterminal": "https://www.geckoterminal.com/solana/pools/HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3"
       }
     }
   ]
